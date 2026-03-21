@@ -66,6 +66,38 @@ header p {
   font-weight: 500;
 }
 
+/* 페이지 네비게이션 */
+.page-nav {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.page-nav-btn {
+  flex: 1;
+  text-align: center;
+  padding: 14px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1rem;
+  background: white;
+  color: #495057;
+  border: 2px solid #DEE2E6;
+  transition: all 0.15s;
+}
+
+.page-nav-btn.active {
+  background: #1971C2;
+  color: white;
+  border-color: #1971C2;
+}
+
+.page-nav-btn:hover:not(.active) {
+  border-color: #ADB5BD;
+  background: #F8F9FA;
+}
+
 /* 광고 */
 .ad-area {
   background: #E9ECEF;

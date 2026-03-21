@@ -1,0 +1,129 @@
+/* 건강 페이지 전용 스타일 */
+
+:root {
+  --h-diabetes: #E03131;
+  --h-hypertension: #C2255C;
+  --h-arthritis: #5C7CFA;
+  --h-osteoporosis: #7950F2;
+  --h-dementia: #0C8599;
+  --h-heart: #E8590C;
+  --h-eye: #2F9E44;
+  --h-exercise: #1971C2;
+}
+
+/* 헤더 */
+.health-header {
+  background: linear-gradient(135deg, #2F9E44, #37B24D);
+}
+
+/* 페이지 네비게이션 */
+.page-nav {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.page-nav-btn {
+  flex: 1;
+  text-align: center;
+  padding: 14px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1rem;
+  background: white;
+  color: #495057;
+  border: 2px solid #DEE2E6;
+  transition: all 0.15s;
+}
+
+.page-nav-btn.active {
+  background: #2F9E44;
+  color: white;
+  border-color: #2F9E44;
+}
+
+.page-nav-btn:hover:not(.active) {
+  border-color: #ADB5BD;
+  background: #F8F9FA;
+}
+
+/* 빠른 메뉴 */
+.health-nav {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.nav-btn.h-diabetes     { background: var(--h-diabetes); }
+.nav-btn.h-hypertension { background: var(--h-hypertension); }
+.nav-btn.h-arthritis    { background: var(--h-arthritis); }
+.nav-btn.h-osteoporosis { background: var(--h-osteoporosis); }
+.nav-btn.h-dementia     { background: var(--h-dementia); }
+.nav-btn.h-heart        { background: var(--h-heart); }
+.nav-btn.h-eye          { background: var(--h-eye); }
+.nav-btn.h-exercise     { background: var(--h-exercise); }
+
+/* 섹션 타이틀 */
+.h-diabetes-title     { border-color: var(--h-diabetes);     color: var(--h-diabetes); }
+.h-hypertension-title { border-color: var(--h-hypertension); color: var(--h-hypertension); }
+.h-arthritis-title    { border-color: var(--h-arthritis);    color: var(--h-arthritis); }
+.h-osteoporosis-title { border-color: var(--h-osteoporosis); color: var(--h-osteoporosis); }
+.h-dementia-title     { border-color: var(--h-dementia);     color: var(--h-dementia); }
+.h-heart-title        { border-color: var(--h-heart);        color: var(--h-heart); }
+.h-eye-title          { border-color: var(--h-eye);          color: var(--h-eye); }
+.h-exercise-title     { border-color: var(--h-exercise);     color: var(--h-exercise); }
+
+/* 카드 색상 */
+.h-diabetes-card     { border-left-color: var(--h-diabetes); }
+.h-hypertension-card { border-left-color: var(--h-hypertension); }
+.h-arthritis-card    { border-left-color: var(--h-arthritis); }
+.h-osteoporosis-card { border-left-color: var(--h-osteoporosis); }
+.h-dementia-card     { border-left-color: var(--h-dementia); }
+.h-heart-card        { border-left-color: var(--h-heart); }
+.h-eye-card          { border-left-color: var(--h-eye); }
+.h-exercise-card     { border-left-color: var(--h-exercise); }
+
+/* 하이라이트 카드 */
+.h-diabetes-card.highlight     { border-color: var(--h-diabetes);     background: #FFF5F5; }
+.h-hypertension-card.highlight { border-color: var(--h-hypertension); background: #FFF0F6; }
+.h-arthritis-card.highlight    { border-color: var(--h-arthritis);    background: #EDF2FF; }
+.h-osteoporosis-card.highlight { border-color: var(--h-osteoporosis); background: #F3F0FF; }
+.h-dementia-card.highlight     { border-color: var(--h-dementia);     background: #E3FAFC; }
+.h-heart-card.highlight        { border-color: var(--h-heart);        background: #FFF4EE; }
+.h-eye-card.highlight          { border-color: var(--h-eye);          background: #EBFBEE; }
+.h-exercise-card.highlight     { border-color: var(--h-exercise);     background: #E7F5FF; }
+
+/* 혈압 표 */
+.bp-table {
+  margin-top: 10px;
+  border-radius: 8px;
+  overflow: hidden;
+  font-size: 0.95rem;
+}
+
+.bp-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  padding: 8px 12px;
+  gap: 8px;
+}
+
+.bp-row.header-row {
+  background: #495057;
+  color: white;
+  font-weight: 700;
+}
+
+.bp-row.normal  { background: #EBFBEE; color: #2F9E44; font-weight: 500; }
+.bp-row.warning { background: #FFF9DB; color: #E67700; font-weight: 500; }
+.bp-row.danger  { background: #FFF5F5; color: #E03131; font-weight: 700; }
+
+/* 모바일 */
+@media (max-width: 640px) {
+  .health-nav {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .page-nav {
+    flex-direction: column;
+  }
+}

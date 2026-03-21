@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="어르신을 위한 좋은 글과 명언 모음. 인생, 건강, 가족, 행복에 관한 따뜻한 글귀를 만나보세요.">
+  <meta name="keywords" content="좋은글, 명언, 인생명언, 어르신 좋은글, 카카오톡 좋은글, 노인 명언, 감동글귀, 하루명언">
+  <title>좋은 글 · 명언 모음 - 어르신을 위한 따뜻한 글귀</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="quotes.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="quotes-header">
+    <div class="container">
+      <div class="header-icon">✨</div>
+      <h1>좋은 글 · 명언 모음</h1>
+      <p>마음에 닿는 따뜻한 글귀를 만나보세요</p>
+    </div>
+  </header>
+
+  <!-- 페이지 이동 -->
+  <div class="container">
+    <div class="page-nav">
+      <a href="index.html" class="page-nav-btn">🏠 복지혜택</a>
+      <a href="health.html" class="page-nav-btn">🏥 건강 정보</a>
+      <a href="quotes.html" class="page-nav-btn active">✨ 좋은 글</a>
+    </div>
+  </div>
+
+  <!-- 광고 영역 상단 -->
+  <div class="container">
+    <div class="ad-area">광고</div>
+  </div>
+
+  <main class="container">
+
+    <!-- 오늘의 글 -->
+    <section class="today-quote">
+      <div class="today-label">✨ 오늘의 글</div>
+      <blockquote id="todayQuote"></blockquote>
+      <cite id="todayAuthor"></cite>
+    </section>
+
+    <!-- 카테고리 탭 -->
+    <div class="tab-wrap">
+      <button class="tab active" onclick="filterQuotes('all')">전체</button>
+      <button class="tab" onclick="filterQuotes('life')">인생</button>
+      <button class="tab" onclick="filterQuotes('health')">건강</button>
+      <button class="tab" onclick="filterQuotes('family')">가족</button>
+      <button class="tab" onclick="filterQuotes('happiness')">행복</button>
+      <button class="tab" onclick="filterQuotes('gratitude')">감사</button>
+    </div>
+
+    <!-- 명언 목록 -->
+    <div class="quotes-grid" id="quotesGrid"></div>
+
+    <!-- 광고 영역 하단 -->
+    <div class="ad-area">광고</div>
+
+    <!-- SEO 텍스트 -->
+    <section class="info-section">
+      <h2>좋은 글이 주는 힘</h2>
+      <p>하루에 좋은 글 한 편을 읽는 것만으로도 마음이 따뜻해지고 긍정적인 하루를 시작할 수 있습니다. 오랜 세월을 살아온 어르신들의 삶의 지혜가 담긴 명언들을 매일 만나보세요.</p>
+      <h2>자주 찾는 글</h2>
+      <div class="faq">
+        <div class="faq-item">
+          <strong>카카오톡으로 공유하는 방법</strong>
+          <p>마음에 드는 글의 내용을 길게 누르면 복사할 수 있습니다. 복사 후 카카오톡에 붙여넣기 하여 소중한 분들과 나눠보세요.</p>
+        </div>
+        <div class="faq-item">
+          <strong>매일 새로운 글을 보고 싶다면</strong>
+          <p>페이지를 즐겨찾기에 추가해두시면 매일 새로운 오늘의 글을 만나보실 수 있습니다.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>마음에 드는 글은 소중한 분들과 나눠보세요.</p>
+      <p>© 2026 좋은 글 · 명언 모음</p>
+    </div>
+  </footer>
+
+  <script src="quotes.js"></script>
+
+</body>
+</html>

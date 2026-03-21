@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://senior-welfare.vercel.app/sitemap.xml
